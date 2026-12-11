@@ -36,3 +36,4 @@ Run `capture.ps1` with the app open to capture the three real screens below.
 Bangladeshi-first recipes and ingredient keyword filtering (not halal certification). Local food images are AI-generated.
 
 
+
