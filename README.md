@@ -21,12 +21,10 @@ flutter run
 ```
 
 ## Screenshots
-Run `capture.ps1` with the app open to capture the three real screens below.
-![Home](screenshots/home.png)
 
-![Recipe Details](screenshots/details.png)
-
-![Profile](screenshots/profile.png)
+| Home | Recipe Details | Profile |
+| :---: | :---: | :---: |
+| <img src="screenshots/home.png" width="220"> | <img src="screenshots/details.png" width="220"> | <img src="screenshots/profile.png" width="220"> |
 
 ## Optional Extensions
 - Pull-to-refresh on category and meal list screens.
@@ -34,6 +32,7 @@ Run `capture.ps1` with the app open to capture the three real screens below.
 
 ## Additional Features
 Bangladeshi-first recipes and ingredient keyword filtering (not halal certification). Local food images are AI-generated.
+
 
 
 
